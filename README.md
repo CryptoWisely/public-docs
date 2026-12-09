@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="http://cryptowisely.io/wp-content/uploads/2025/12/CryptoWisely_Github_Banner-1.png" width="2000" alt="CryptoWisely Banner"/>
+  <img src="https://cryptowisely.io/wp-content/uploads/2025/12/CryptoWisely_Github_Banner-1.png" width="2000" alt="CryptoWisely Banner"/>
 </p>
 
 # CryptoWisely — Public Frameworks & Case Documentation
@@ -31,9 +31,7 @@ A compact selection of public and access-controlled case documentation:
 - [Oceon | Framework Study Case (Access-Controlled)](case-studies/ocean-framework-study-case.md)
 - [NDA Case | RWA Infrastructure & Market Access (US-Focused)](case-studies/rwa-infrastructure-market-access.md)
 
-> Some cases are intentionally abstracted.  
-> Full documentation is shared selectively via:  
-> https://cryptowisely.io/confidential-case-access-request/
+> Some cases are intentionally abstracted. Confidential materials are not publicly available. For an advisory enquiry, [contact CryptoWisely](https://cryptowisely.io/#contact).
 
 ---
 
@@ -121,8 +119,7 @@ Research-led support where market clarity or partner coordination is required.
 **Website:** https://cryptowisely.io  
 **LinkedIn:** https://www.linkedin.com/company/cryptowiselyio/  
 
-For confidential documentation access or collaboration inquiries:  
-https://cryptowisely.io/confidential-case-access-request/
+For advisory enquiries, [contact CryptoWisely](https://cryptowisely.io/#contact).
 
 ---
 
