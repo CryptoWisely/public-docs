@@ -7,5 +7,4 @@ This folder contains public case studies and anonymized examples.
 - **Oceon (access-controlled)**
 - **RWA Infrastructure (public)**
 
-Access (extended material — for access-controlled cases only):  
-https://cryptowisely.io/confidential-case-access-request/
+Extended material for access-controlled cases is not publicly available. For an advisory enquiry, [contact CryptoWisely](https://cryptowisely.io/#contact).
