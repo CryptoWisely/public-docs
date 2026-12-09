@@ -1,131 +1,39 @@
 <p align="center">
-  <img src="https://cryptowisely.io/wp-content/uploads/2025/12/CryptoWisely_Github_Banner-1.png" width="2000" alt="CryptoWisely Banner"/>
+  <img src="https://cryptowisely.io/wp-content/uploads/2025/12/CryptoWisely_Github_Banner-1.png" width="2000" alt="CryptoWisely"/>
 </p>
 
-# CryptoWisely — Public Frameworks & Case Documentation
+# CryptoWisely | Public Research and Frameworks
 
-This repository documents how we **think, design, and structure** crypto, Web3, and digital asset strategies.  
-It is **not a service catalog** — it is a public view into our decision frameworks, architecture logic, and execution models.
+CryptoWisely is an independent strategy, advisory and research firm for institutional digital assets. We help providers prepare for institutional customers, and we help treasury and investment teams assess how digital assets would fit their operations.
 
-Welcome to the official public repository of **CryptoWisely**, showcasing how compliant growth, market access, and digital asset systems are designed in practice.
+[CryptoWisely.io](https://cryptowisely.io/) · [Services and sample reports](https://cryptowisely.io/products/) · [Contact](https://cryptowisely.io/#contact)
 
----
+## What we do
 
-## 📘 Table of Contents
-- [About CryptoWisely](#-about-cryptowisely)
-- [📂 Case Studies](#-case-studies)
-- [I — Market Structure & Infrastructure Readiness](#-i--market-structure--infrastructure-readiness)
-- [II — Licensing, Regulation & Compliance Coordination](#-ii--licensing-regulation--compliance-coordination)
-- [III — Product & Tokenization Design Advisory](#-iii--product--tokenization-design-advisory)
-- [IV — GTM Strategy, Growth & Activation](#-iv--gtm-strategy-growth--activation)
-- [V — Institutional & Investor Briefings](#-v--institutional--investor-briefings)
-- [VI — Research & Ecosystem Execution Support](#-vi--research--ecosystem-execution-support)
+| Service | What it helps a team decide |
+| --- | --- |
+| **Diagnostic Reviews** | Which product, buyer or market decision to address first; what a treasury team needs to verify before using a stablecoin route; and what a corporate team needs to assess before investing in digital assets. |
+| **Strategic Advisory** | How to approach an institutional market or operating decision, including market entry, buyer readiness, custody, payments, settlement or tokenization. |
+| **Documentation & Delivery** | What to capture in a due diligence pack, an operating guide or another agreed document. |
 
----
+The product catalogue describes fixed-scope reviews, eligibility and samples. Follow-on services retain the prerequisites stated there. CryptoWisely provides advisory and research; it does not execute trades, hold client assets or provide legal advice.
 
-## 📂 Case Studies
-A compact selection of public and access-controlled case documentation:
+## Research and publications
 
-- [BtcTurk | Integrated Growth & Market Trust](case-studies/btcturk-integrated-growth.md)
-- [NovaX | Strategic GTM & Token Architecture (Confidential)](case-studies/novax-strategic-gtm-token-architecture.md)
-- [Oceon | Framework Study Case (Access-Controlled)](case-studies/ocean-framework-study-case.md)
-- [NDA Case | RWA Infrastructure & Market Access (US-Focused)](case-studies/rwa-infrastructure-market-access.md)
+- **[CryptoWisely research](https://cryptowisely.io/):** Research on stablecoins, tokenization, market infrastructure, custody, market access and regulatory frameworks.
+- **[Onchain Markets](https://onchainmarkets.blog/):** Longer analysis on the institutional use of digital assets and the financial infrastructure that supports it.
+- **[Digital Asset Bulletin](https://digitalassetbulletin.com/):** News on institutional digital assets, regulation and financial market infrastructure.
+- **[CryptoWisely on YouTube](https://www.youtube.com/@CryptoWisely):** Explainers, product walkthroughs and films. [From Hype to Habit](https://www.youtube.com/watch?v=wj8Vbdc0c6c) examines when an innovation becomes part of ordinary financial operations.
 
-> Some cases are intentionally abstracted. Confidential materials are not publicly available. For an advisory enquiry, [contact CryptoWisely](https://cryptowisely.io/#contact).
+## Forthcoming book
 
----
+*Institutional Digital Assets: Operating Models, Controls, and Market Structure*, by CryptoWisely founder Orcun Onur, is forthcoming from Apress, part of Springer Nature. It examines how legal rights, custody, settlement, reporting and controls work when digital assets enter institutional operations.
 
-## 🚀 About CryptoWisely
-CryptoWisely supports Web3, digital asset, and fintech teams in turning complex regulatory, technical, and market realities into **clear, execution-ready operating systems**.
+## In this repository
 
-We work at the intersection of:
-- market structure,
-- regulation,
-- tokenization,
-- custody & settlement,
-- and go-to-market strategy.
+- [Frameworks](frameworks/): Decision frameworks for institutional digital assets.
+- [Case studies](case-studies/): Public cases and abstracted examples. Confidential materials are not publicly available.
+- [Playbooks](playbooks/): Public methods and documentation references.
+- [Research notes](research/): Background for the repository's research materials.
 
-Our role is to help teams build **trust-first, regulation-aware, and institutionally credible growth** — without hype-driven shortcuts.
-
----
-
-## 🧭 I — Market Structure & Infrastructure Readiness
-We help teams understand *how money, custody, and settlement actually move* before any product or token design.
-
-**Focus areas:**
-- Stablecoin vs tokenized deposit vs CBDC rails
-- Custody & settlement flow mapping
-- Market access pathways (banks, brokers, venues)
-- Risk framing: compliance, counterparties, operational safety
-
----
-
-## 🛡 II — Licensing, Regulation & Compliance Coordination
-We coordinate regulatory strategy and licensing processes through trusted legal partners while shaping compliance-aligned narratives.
-
-**Focus areas:**
-- Jurisdiction mapping (EU, MENA, CIS, offshore hubs)
-- VASP / crypto licensing coordination
-- AML-sensitive communication design
-- Regulatory constraints translated into product logic
-
----
-
-## 🔧 III — Product & Tokenization Design Advisory
-From concept to execution, we design **non-speculative, infrastructure-first tokenization models**.
-
-**Focus areas:**
-- Product definition & operating model clarity
-- Tokenization logic (what is tokenized, why, and how)
-- Ownership, transfer, and settlement structure design
-- Investor and stakeholder alignment materials
-
----
-
-## 🚀 IV — GTM Strategy, Growth & Activation
-Once foundations are right, we build the go-to-market sequence — without over-claiming or misaligned narratives.
-
-**Focus areas:**
-- Positioning & narrative architecture
-- ICP definition (institutional vs retail vs hybrid)
-- Channel strategy & activation flows
-- Analytics, dashboards, and optimization loops
-
----
-
-## 🏛 V — Institutional & Investor Briefings
-Structured briefings for funds, family offices, and corporate teams navigating digital assets.
-
-**Focus areas:**
-- Stablecoin, custody, tokenization landscape briefings
-- Market structure risk & regulatory inflection points
-- Decision-support frameworks (non-promotional)
-- Executive onboarding sessions
-
----
-
-## 📊 VI — Research & Ecosystem Execution Support
-Research-led support where market clarity or partner coordination is required.
-
-**Focus areas:**
-- Custom research & comparative analysis
-- Tokenization & RWA ecosystem mapping
-- Partner coordination (legal, custody, infra)
-- Compliance-aligned thought leadership support
-
----
-
-## 📫 Contact & Links
-**Website:** https://cryptowisely.io  
-**LinkedIn:** https://www.linkedin.com/company/cryptowiselyio/  
-
-For advisory enquiries, [contact CryptoWisely](https://cryptowisely.io/#contact).
-
----
-
-<p align="center">
-  <sub>
-    <strong>Version:</strong> 1.1.0 • <strong>Last Updated:</strong> January 2026<br>
-    Maintained by <strong>CryptoWisely ©</strong>
-  </sub>
-</p>
+The public website is the current source for services, scopes and pricing. For an advisory enquiry, [contact CryptoWisely](https://cryptowisely.io/#contact). [LinkedIn](https://www.linkedin.com/company/cryptowiselyio/)
