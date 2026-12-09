@@ -3,7 +3,7 @@
 **Visibility:** Access-controlled (NDA)  
 **Scope:** Regulated digital asset systems, RWA structures, settlement sequencing and institutional market access  
 **Timeframe:** 2024–2025  
-**Access:** https://cryptowisely.io/confidential-case-access-request/
+**Access:** Not publicly available. For an advisory enquiry, [contact CryptoWisely](https://cryptowisely.io/#contact).
 
 **Engagement Type:** Strategic advisory framework  
 **Status:** Sample framework snapshot — non-distributable
