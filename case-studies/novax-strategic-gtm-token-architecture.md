@@ -3,7 +3,7 @@
 **Visibility:** Access-controlled (NDA)  
 **Scope:** Strategic GTM architecture, token utility design and ecosystem activation  
 **Timeframe:** 2025  
-**Access:** https://cryptowisely.io/confidential-case-access-request/
+**Access:** Not publicly available. For an advisory enquiry, [contact CryptoWisely](https://cryptowisely.io/#contact).
 
 **Engagement Type:** Confidential strategic framework  
 **Status:** Sample work snapshot — non-distributable
